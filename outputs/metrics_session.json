@@ -1,0 +1,6 @@
+{
+  "baseline_valid_mae": 2081.476639030069,
+  "baseline_test_mae": 2055.206405193929,
+  "lgbm_valid_mae": 2062.7012723153903,
+  "lgbm_test_mae": 2006.5314142573045
+}

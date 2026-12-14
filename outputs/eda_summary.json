@@ -1,0 +1,10 @@
+{
+  "duration_median_sec": 727.0,
+  "duration_mean_sec": 2309.3754246891067,
+  "peak_hour": 7,
+  "peak_hour_sessions": 380943,
+  "top_tower": "31.0519_121.7699",
+  "top_tower_sessions": 25885,
+  "median_sessions_per_user": 119.0,
+  "max_sessions_per_user": 18635
+}

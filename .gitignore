@@ -1,0 +1,16 @@
+# данные
+data/raw/
+data/processed/
+*.xlsx
+*.parquet
+
+# окружение
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# системное
+.DS_Store
+
+# графики (генерируются заново)
+outputs/figures/*.png
